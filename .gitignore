@@ -1,0 +1,10 @@
+.local/
+.cache/
+.config/
+.godot/
+.Trash/
+Downloads/
+*.zip
+*.tar.xz
+*.arm64
+*.x86_64
